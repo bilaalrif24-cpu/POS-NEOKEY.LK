@@ -9,13 +9,10 @@ npm install
 npx wrangler login          # opens the browser once to authorise your Cloudflare account
 ```
 
-## 2. Create the database (one time)
-```bash
-npx wrangler d1 create neokey-db
-```
-It prints a `database_id`. Open `wrangler.jsonc` and replace `REPLACE_WITH_YOUR_D1_DATABASE_ID` with it.
+## 2. Connect the existing D1 database
+The `wrangler.jsonc` file is already configured for the Cloudflare D1 database named `neokey-db`. Its database ID is set in that file. Do not create a second database unless you intentionally want a fresh installation.
 
-Create the tables:
+Create the tables in the existing remote database:
 ```bash
 npx wrangler d1 migrations apply neokey-db --remote
 ```

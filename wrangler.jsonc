@@ -12,8 +12,8 @@
     {
       "binding": "DB",
       "database_name": "neokey-db",
-      // Run:  npx wrangler d1 create neokey-db   and paste the printed database_id here (see SETUP.md)
-      "database_id": "REPLACE_WITH_YOUR_D1_DATABASE_ID",
+      // Cloudflare D1 database created by the project owner (see SETUP.md)
+      "database_id": "e397eaa2-059b-425d-ba35-acaee26fc4da",
       "migrations_dir": "migrations"
     }
   ],
